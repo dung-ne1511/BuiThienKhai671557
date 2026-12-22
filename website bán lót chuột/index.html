@@ -1,170 +1,223 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mousepad Store - Lót chuột Gaming &amp; Văn phòng</title>
-    <meta name="description" content="Khám phá những mẫu lót chuột đẹp, chất lượng dành cho góc máy học tập, làm việc và chơi game.">
+    <title>Mousepad Store</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
     <!-- THANH THÔNG BÁO -->
-    <div class="thong-bao" role="status">
+    <div class="thong-bao">
         Miễn phí vận chuyển cho đơn hàng từ 500.000đ
     </div>
 
+
     <!-- HEADER -->
     <header class="dau-trang">
-        <a href="#trang-chu" class="logo">
-            MOUSEPAD STORE
-        </a>
 
-        <nav class="menu" aria-label="Điều hướng chính">
+        <div class="logo">
+            MOUSEPAD STORE
+        </div>
+
+        <nav class="menu">
             <a href="#trang-chu">Trang chủ</a>
             <a href="#san-pham">Sản phẩm</a>
             <a href="#gioi-thieu">Giới thiệu</a>
             <a href="#lien-he">Liên hệ</a>
         </nav>
 
-        <button type="button" class="btn-gio-hang" id="btn-mo-gio-hang" aria-label="Mở giỏ hàng">
+        <button onclick="moGioHang()">
             Giỏ hàng (<span id="so-luong">0</span>)
         </button>
+
     </header>
 
-    <!-- NỘI DUNG CHÍNH -->
-    <main>
-        <!-- BANNER -->
-        <section class="banner" id="trang-chu">
-            <div class="banner-noi-dung">
-                <h1>Mousepad Store</h1>
-                <p>Khám phá những mẫu lót chuột đẹp, chất lượng dành cho góc máy của bạn.</p>
-                <a href="#san-pham" class="btn-chinh">Xem sản phẩm</a>
+
+    <!-- BANNER -->
+    <section class="banner" id="trang-chu">
+
+        <div>
+            <h1>Mousepad Store</h1>
+
+            <p>
+                Khám phá những mẫu lót chuột đẹp,
+                chất lượng dành cho góc máy của bạn.
+            </p>
+
+            <a href="#san-pham">Xem sản phẩm</a>
+        </div>
+
+    </section>
+
+
+    <!-- SẢN PHẨM -->
+    <section class="san-pham" id="san-pham">
+
+        <div class="tieu-de">
+            <h2>Sản phẩm nổi bật</h2>
+            <p>Những mẫu lót chuột được yêu thích</p>
+        </div>
+
+
+        <div class="danh-sach-san-pham">
+
+            <div class="san-pham-item">
+
+                <img src="images/lot-chuot-1.jpg"
+                     alt="Lót chuột 1">
+
+                <h3>Lót chuột Gaming 1</h3>
+
+                <p>199.000đ</p>
+
+                <button onclick="themVaoGio(1)">
+                    Thêm vào giỏ
+                </button>
+
             </div>
-        </section>
 
-        <!-- SẢN PHẨM -->
-        <section class="san-pham" id="san-pham">
-            <div class="tieu-de">
-                <h2>Sản phẩm nổi bật</h2>
-                <p>Những mẫu lót chuột được yêu thích</p>
+
+            <div class="san-pham-item">
+
+                <img src="images/lot-chuot-2.jpg"
+                     alt="Lót chuột 2">
+
+                <h3>Lót chuột Gaming 2</h3>
+
+                <p>249.000đ</p>
+
+                <button onclick="themVaoGio(2)">
+                    Thêm vào giỏ
+                </button>
+
             </div>
 
-            <div class="danh-sach-san-pham">
-                <article class="san-pham-item">
-                    <img src="images/lot-chuot-1.jpg" alt="Lót chuột Gaming 1" loading="lazy">
-                    <h3>Lót chuột Gaming 1</h3>
-                    <p class="gia-san-pham">199.000đ</p>
-                    <button type="button" class="btn-them-gio" data-id="1">Thêm vào giỏ</button>
-                </article>
 
-                <article class="san-pham-item">
-                    <img src="images/lot-chuot-2.jpg" alt="Lót chuột Gaming 2" loading="lazy">
-                    <h3>Lót chuột Gaming 2</h3>
-                    <p class="gia-san-pham">249.000đ</p>
-                    <button type="button" class="btn-them-gio" data-id="2">Thêm vào giỏ</button>
-                </article>
+            <div class="san-pham-item">
 
-                <article class="san-pham-item">
-                    <img src="images/lot-chuot-3.jpg" alt="Lót chuột Gaming 3" loading="lazy">
-                    <h3>Lót chuột Gaming 3</h3>
-                    <p class="gia-san-pham">299.000đ</p>
-                    <button type="button" class="btn-them-gio" data-id="3">Thêm vào giỏ</button>
-                </article>
+                <img src="images/lot-chuot-3.jpg"
+                     alt="Lót chuột 3">
 
-                <article class="san-pham-item">
-                    <img src="images/lot-chuot-4.jpg" alt="Lót chuột Gaming 4" loading="lazy">
-                    <h3>Lót chuột Gaming 4</h3>
-                    <p class="gia-san-pham">349.000đ</p>
-                    <button type="button" class="btn-them-gio" data-id="4">Thêm vào giỏ</button>
-                </article>
+                <h3>Lót chuột Gaming 3</h3>
+
+                <p>299.000đ</p>
+
+                <button onclick="themVaoGio(3)">
+                    Thêm vào giỏ
+                </button>
+
             </div>
-        </section>
 
-        <!-- GIỚI THIỆU -->
-        <section class="gioi-thieu" id="gioi-thieu">
-            <h2>Về Mousepad Store</h2>
-            <p>Chúng tôi cung cấp các sản phẩm lót chuột dành cho học tập, làm việc và chơi game.</p>
-        </section>
 
-        <!-- LIÊN HỆ -->
-        <section class="lien-he" id="lien-he">
-            <h2>Liên hệ với chúng tôi</h2>
-            <address>
-                <p>Hotline: <a href="tel:0123456789">0123 456 789</a></p>
-                <p>Email: <a href="mailto:mousepadstore@gmail.com">mousepadstore@gmail.com</a></p>
-            </address>
-        </section>
-    </main>
+            <div class="san-pham-item">
+
+                <img src="images/lot-chuot-4.jpg"
+                     alt="Lót chuột 4">
+
+                <h3>Lót chuột Gaming 4</h3>
+
+                <p>349.000đ</p>
+
+                <button onclick="themVaoGio(4)">
+                    Thêm vào giỏ
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GIỚI THIỆU -->
+    <section class="gioi-thieu" id="gioi-thieu">
+
+        <h2>Về Mousepad Store</h2>
+
+        <p>
+            Chúng tôi cung cấp các sản phẩm lót chuột
+            dành cho học tập, làm việc và chơi game.
+        </p>
+
+    </section>
+
+
+    <!-- LIÊN HỆ -->
+    <section class="lien-he" id="lien-he">
+
+        <h2>Liên hệ với chúng tôi</h2>
+
+        <p>Hotline: 0123 456 789</p>
+
+        <p>Email: mousepadstore@gmail.com</p>
+
+    </section>
+
 
     <!-- FOOTER -->
     <footer class="chan-trang">
-        <p>&copy; 2026 Mousepad Store. Bảo lưu mọi quyền.</p>
+
+        <p>© 2026 Mousepad Store</p>
+
     </footer>
 
+
     <!-- KHU VỰC GIỎ HÀNG -->
-    <aside class="gio-hang" id="gio-hang" role="dialog" aria-label="Giỏ hàng" aria-hidden="true">
-        <div class="gio-hang-header">
-            <h2>Giỏ hàng</h2>
-            <button type="button" id="btn-dong-gio-hang" aria-label="Đóng giỏ hàng">Đóng</button>
-        </div>
+    
+<div class="gio-hang" id="gio-hang">
+    <h2>Giỏ hàng</h2>
 
-        <div id="danh-sach-gio-hang"></div>
+    <button onclick="dongGioHang()">Đóng</button>
 
-        <div class="gio-hang-footer">
-            <h3 id="tong-tien">Tổng tiền: 0đ</h3>
-            <button type="button" id="btn-mo-thanh-toan">Tiến hành thanh toán</button>
-        </div>
-    </aside>
+    <div id="danh-sach-gio-hang"></div>
 
-    <!-- FORM THANH TOÁN -->
-    <section class="thanh-toan" id="thanh-toan" role="dialog" aria-label="Thanh toán" aria-hidden="true">
-        <h2>Thông tin thanh toán</h2>
+    <h3 id="tong-tien">Tổng tiền: 0đ</h3>
 
-        <form id="form-thanh-toan">
-            <div class="form-group">
-                <label for="ho-ten">Họ và tên:</label>
-                <input type="text" id="ho-ten" name="hoTen" placeholder="Nhập họ tên" required minlength="2">
-            </div>
+    <button onclick="moThanhToan()">Tiến hành thanh toán</button>
+</div>
 
-            <div class="form-group">
-                <label for="so-dien-thoai">Số điện thoại:</label>
-                <input type="tel" id="so-dien-thoai" name="soDienThoai" placeholder="Ví dụ: 0912345678" required pattern="^(0|\+84)[0-9]{9}$" title="Vui lòng nhập số điện thoại Việt Nam hợp lệ (10 số)">
-            </div>
+<!-- FORM THANH TOÁN -->
+<div class="thanh-toan" id="thanh-toan">
+    <h2>Thông tin thanh toán</h2>
 
-            <div class="form-group">
-                <label for="dia-chi">Địa chỉ nhận hàng:</label>
-                <textarea id="dia-chi" name="diaChi" rows="3" placeholder="Nhập địa chỉ nhận hàng chi tiết" required minlength="10"></textarea>
-            </div>
+    <label>Họ và tên:</label>
+    <input type="text" id="ho-ten" placeholder="Nhập họ tên">
 
-            <div class="form-group">
-                <label for="phuong-thuc">Phương thức thanh toán:</label>
-                <select id="phuong-thuc" name="phuongThuc" required>
-                    <option value="COD">Thanh toán khi nhận hàng (COD)</option>
-                    <option value="Chuyển khoản">Chuyển khoản ngân hàng</option>
-                </select>
-            </div>
+    <label>Số điện thoại:</label>
+    <input type="text" id="so-dien-thoai" placeholder="Nhập số điện thoại">
 
-            <h3 id="tong-thanh-toan">Tổng tiền: 0đ</h3>
+    <label>Địa chỉ nhận hàng:</label>
+    <textarea id="dia-chi" placeholder="Nhập địa chỉ nhận hàng"></textarea>
 
-            <div class="form-actions">
-                <button type="submit" id="btn-dat-hang">Xác nhận đặt hàng</button>
-                <button type="button" id="btn-dong-thanh-toan">Quay lại</button>
-            </div>
-        </form>
-    </section>
+    <label>Phương thức thanh toán:</label>
+    <select id="phuong-thuc">
+        <option value="COD">Thanh toán khi nhận hàng (COD)</option>
+        <option value="Chuyển khoản">Chuyển khoản ngân hàng</option>
+    </select>
 
-    <!-- THÔNG BÁO ĐẶT HÀNG -->
-    <div class="thong-bao-dat-hang" id="thong-bao-dat-hang" role="alertdialog" aria-label="Thông báo đặt hàng" aria-hidden="true">
-        <h2>Đặt hàng thành công!</h2>
-        <p>Cảm ơn bạn đã mua hàng tại Mousepad Store.</p>
-        <button type="button" id="btn-dong-thong-bao">Hoàn tất</button>
-    </div>
+    <h3 id="tong-thanh-toan">Tổng tiền: 0đ</h3>
 
-    <!-- JAVASCRIPT (defer giúp tải không chặn hiển thị HTML) -->
-    <script src="js/script.js" defer></script>
+    <button onclick="datHang()">Xác nhận đặt hàng</button>
+    <button onclick="dongThanhToan()">Quay lại</button>
+</div>
+
+<!-- THÔNG BÁO ĐẶT HÀNG -->
+<div class="thong-bao-dat-hang" id="thong-bao-dat-hang">
+    <h2>Đặt hàng thành công!</h2>
+    <p>Cảm ơn bạn đã mua hàng tại Mousepad Store.</p>
+    <button onclick="dongThongBao()">Hoàn tất</button>
+</div>
+
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
 
 </body>
 </html>
